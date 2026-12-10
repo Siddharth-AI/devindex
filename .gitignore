@@ -32,14 +32,12 @@
 .classpath
 *.launch
 .settings
-.vscode/
 
 #System Files
 .DS_Store
 Thumbs.db
 
 # Local AI Knowledge Base
-.env
 chroma-neo-knowledge-base/
 chroma-neo-memory-core/
 
@@ -52,3 +50,4 @@ test-results/
 # bytes (neomjs/neo#17798).
 .agents/skills
 .claude/skills/
+config.bat
